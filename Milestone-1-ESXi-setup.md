@@ -25,13 +25,13 @@
 * set static ip
 * to get to the page no is to go to the ip entered 192.168.3.16 and enter the username and password.
 
-**to add 480-LAN and 480 WAN**
-* go to networking and add virtual switches and port groups with the names 480-LAN and 480-WAN and link the matching names together.
+**to add 350-LAN and Cyber-WAN**
+* go to networking and add virtual switches and port groups with the names 350-LAN and Cyber-WAN and link the matching names together.
 * delete up link when setting up the virtual switch.
 
 **to add vms(FW)**
 * create isos directory in a datastore and download vyos and xubuntu from 480-share into it.
-* go to create new virtual machine set the name to 480-fw12 then set settings to "linux","ESXi 6.5", "Debian 9" 
+* go to create new virtual machine set the name to 350-fw6 then set settings to "linux","ESXi 6.5", "Debian 9" 
 * store in a data store
 * in specification: 
 * memory: 1024 MB
