@@ -1,4 +1,4 @@
-## to get into cyber.local while in the viewpoertal
+## to get into cyber.local while in the viewportal
 * go to \\foster-synology.cyber.local
 * enter username 350guest and pass Sys350G! 
 
