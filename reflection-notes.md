@@ -4,15 +4,27 @@
 * For some reason the MGMT01 VM is unable to connect to the gateway yet AD can. going to ask for help troubleshooting.
 * turns out the MGMT01 VM was set to automatic and needed to set to Manuel. The VM works fine now, it is able to connect to the internet and ping all other VMs.
 * I am unsure if I made the the Nested-EXSI correctly. Going to ask and see if I can get help just checking my work, just to make sure I did everything right.
+
 **Milestone 2:**
+
 **Milestone 3:**
+
 **Milestone 4:** 
+
 **Milestone 5:** 
+
 **Milestone 6:** 
+
 **Milestone 7:** 
+
 **Milestone 8:** 
+
 **Milestone 9:** 
+
 **Milestone 10:** 
+
 **Milestone 11:** 
+
 **Milestone 12:** 
-**Milestone 13:**  
+
+**Milestone 13:** 
