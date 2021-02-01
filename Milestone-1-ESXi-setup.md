@@ -64,15 +64,14 @@
 **xubuntu set-up**
 * use default settings for initial configuration
 * update the system when you can (in terminal: sudo apt upgrade)
-* install git (sudo apt-get install git)
-* get the 480share off of git hub(git clone https://github.com/gmcyber/480share)
-* as root (chmod +x ubuntu-stealer), then run it(.\ubuntu-stealer)
-* after completion delete the 480share (rm -rf 480share)
-* now reboot
-
-**xubuntu network set up**
-* change the VM network interface to the WAN 
+* change the VM network interface to the LAN 
 * edit wired connection and go to Ipv4
 * enter the appropriate addresses for IP, gateway, and DNS
 * go to routes and enter in the same thing.   
 ![image](https://user-images.githubusercontent.com/47860515/92762177-55326f00-f360-11ea-877e-723e4faa5bf6.png)
+
+**AD set-up**
+*  change the VM network interface to the LAN 
+* get the windows 10 server ISO and go through the installation process.
+* configure the network.
+![image](https://user-images.githubusercontent.com/47860515/106503920-4164e200-6494-11eb-9b83-dfadd86b8ee1.png)
