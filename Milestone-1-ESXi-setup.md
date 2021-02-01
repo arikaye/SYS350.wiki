@@ -31,11 +31,11 @@
 
 **to add vms(FW)**
 * create isos directory in a datastore and download vyos and xubuntu from 480-share into it.
-* go to create new virtual machine set the name to 350-fw6 then set settings to "linux","ESXi 6.5", "Debian 9" 
+* go to create new virtual machine set the name to 350-fw6 then set settings to "linux","ESXi 6.7", "Debian 9" 
 * store in a data store
 * in specification: 
 * memory: 1024 MB
-* hard disk space: 8 GB(click on pull down arrow here and select Thin Provision)
+* hard disk space: 8 GB
 * set network adapter 1 (eth0)to VM network
 * add 2 more network adapters one for WAN and one for LAN.
 * change the CD drive to the Vyos iso
@@ -43,7 +43,7 @@
 **to configure the vyos VM**
 * standard set up with defaults
 * to set a static IP go into configure mode and enter 
-(set interface Ethernet eth# address ###.###.###.###/24)
+(set interface Ethernet eth1 address 10.0.17.2/24)
 * to set a nat rule 
 ###### set nat source rule 10 outbound-interface eth0
 ###### set nat source rule 10 source address (eth1 interface address)
