@@ -1,6 +1,6 @@
 ## to get into cyber.local while in the viewportal
 * go to \\foster-synology.cyber.local
-* enter username 350guest and pass Sys350G! 
+* enter username 350guest and pass 
 
 ## milestones bare metals lab
 **To log in to supermicr server**
