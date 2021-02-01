@@ -74,4 +74,4 @@
 *  change the VM network interface to the LAN 
 * get the windows 10 server ISO and go through the installation process.
 * configure the network.
-*![image](https://user-images.githubusercontent.com/47860515/106503920-4164e200-6494-11eb-9b83-dfadd86b8ee1.png)
+* ![image](https://user-images.githubusercontent.com/47860515/106503920-4164e200-6494-11eb-9b83-dfadd86b8ee1.png)
