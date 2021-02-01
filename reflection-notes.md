@@ -1,0 +1,6 @@
+### Reflections
+**Milestone 1:** 
+* The lab is going ok, managed to do a good chunk of the exsi set up, now all I need to do is create the VMs.
+* For some reason the MGMT01 VM is unable to connect to the gateway yet AD can. going to ask for help troubleshooting.
+* turns out the MGMT01 VM was set to automatic and needed to set to Manuel. The VM works fine now, it is able to connect to the internet and ping all other VMs.
+* I am unsure if I made the the Nested-EXSI correctly. Going to ask and see if I can get help just checking my work, just to make sure I did everything right.
