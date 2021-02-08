@@ -15,6 +15,8 @@
 ![Capture](https://user-images.githubusercontent.com/47860515/92134609-b940ba80-edd7-11ea-9ede-a0cb93a23181.PNG) 
 * the iso is \350-share\ESXI.iso
  
+* log into vcenter at https://192.168.3.16
+
 **installing ESXi 6.7x**
 * go to iKVM/HTML5 and boot the box, then restart it
 * open the keyboard and press f11 when to bring up blue setup box and select the CDROM.
