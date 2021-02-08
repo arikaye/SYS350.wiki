@@ -4,6 +4,8 @@
 
 * change the CDROM setting in Xubuntu to point to that Iso file.
 
+* In windows server, add DNS service to it and configure DNS
+
 **in the terminal in Xubuntu**
 * go to cd /media/Ari/Vmware VCSA/vcsa-ui-installer/lin64, type ./installer
 
