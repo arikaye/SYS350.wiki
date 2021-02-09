@@ -8,7 +8,8 @@
 
 **Milestone 2:**
 * Aside from looking like a bumbling idiot in front of the professor, the lab went ok.
-* There were a few small set backs like needing to restart the installation process due to an error and set up DNS on the windows server(might of been the cause of the first installation failing because it was not set up). 
+* There were a few small set backs like needing to restart the installation process due to an error and set up DNS on the windows server(might of been the cause of the first installation failing because it was not set up).
+* had to remake the nested-EXSI vms and go into the console for each one and apply each of their static IP addresses. 
 
 **Milestone 3:**
 
