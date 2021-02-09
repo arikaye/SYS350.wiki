@@ -6,7 +6,9 @@
 
 * In windows server, add DNS service to it 
 
-*configure DNS and add forward lookup record. 
+* configure DNS and add forward lookup record.
+
+* Have Xubuntu point to the new DNS server. 
 
 **in the terminal in Xubuntu**
 * go to cd /media/Ari/Vmware VCSA/vcsa-ui-installer/lin64, type ./installer
