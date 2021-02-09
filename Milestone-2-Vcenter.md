@@ -30,14 +30,12 @@
 
 **once you are logged into Vcenter**
 * https://10.0.17.3
-* Create a datastore called (data-ari)
-* then create a host in the new datastore
-* host is super6.cyber.local & set root password
-* use defaults for the rest
+* Create a datastore 
+* Then create a cluster (350-cluster) in the new datastore
+* In the cluster, Add all three nested-exsi VMs as hosts, give the ips, username (root), and password.
 
-![image](https://user-images.githubusercontent.com/47860515/94049107-84a29c00-fda2-11ea-951c-23f16f8be2d8.png)
+* (during set up process, had to recreate each nested VM and had to use the console function in VMware to give each Nested VM its own Static IP.)
 
-* create a new cluster called (cluster-ari)
-* create a new named-admin (called ari)
+* create a new named-admin (ari)
 * in menu -> administration -> users & groups -> new user
 * elevate to Administrator ->groups ->administrators ->add members
