@@ -1,9 +1,9 @@
 ### Deploying Host Profiles
 * I enabled SSH on the ESXI server by going to the EXSI host and pressed the enable button.
-* when I ran "esxtop" while I was sshed into the EXSI server and I was flooded with numbers with nothing to indicate what they were for, though a lot of the were "0.00".
+* when I ran "esxtop" while I was sshed into the EXSI server and I was flooded with numbers with nothing to indicate what they were for, though a lot of the were "0.00". Since that was the raw command without filters or anything else, it gave me everything. "-a" is additional switch that can be used with esxtop to display VM statistics. When combined with "-d", one can set a timer to see the statistics update on a time interval. The ability to see the change in statistics over time, allows one to check overall VM performance and to troubleshoot should any abnormalities arise.
 
 **Host Profiles**
-Host profiles are used to quickly configure settings on multiple hosts quickly. This allows for the rapid configuration of hosts and removes then need to make these same modifications by hand.   
+* Host profiles are used to quickly configure settings including adding users, datacenters, and networks on multiple hosts quickly. This allows for the rapid configuration of hosts and removes then need to make these same modifications by hand. A host profile allows for the creation of identical VMs (configuration wise). Very useful to save time. However, host profiles would generally not be used on computers on a different network that can not share the exact identical configuration as the others to function properly. 
 
 **Adding host profiles**
 * first step is to extract a base host from a nested box and modify that host to your specifications.
