@@ -12,6 +12,8 @@
 * had to remake the nested-EXSI vms and go into the console for each one and apply each of their static IP addresses. 
 
 **Milestone 3:**
+* while going thought the list of setting to change on a host profile, there were so many settings and configurations and I had no idea what many on them were for. It was no surprise that the first time I implemented a host profile it was rejected by the nested VMs. knowing me, I probably changed something I shouldn't have.
+* Finally managed to create a host profile that didn't get rejected by the Nested VM. From what I remember from class, we only need to show that the VMs were compliant with the host profile in our submission. I can't put my finger on it but something feels off.
 
 **Milestone 4:** 
 
