@@ -16,6 +16,8 @@
 * Finally managed to create a host profile that didn't get rejected by the Nested VM. From what I remember from class, we only need to show that the VMs were compliant with the host profile in our submission. I can't put my finger on it but something feels off.
 
 **Milestone 4:** 
+* this Lab went by pretty smoothly, though there were some bumps when I didn't know witch Vmnic to choose, but it all turned out well.
+* seems the only questions I had during this lab were technical questions in regards to which settings to pick during configuration. 
 
 **Milestone 5:** 
 
