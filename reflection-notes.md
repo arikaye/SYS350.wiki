@@ -20,6 +20,8 @@
 * seems the only questions I had during this lab were technical questions in regards to which settings to pick during configuration. 
 
 **Milestone 5:** 
+* The lab went ok, Though there were a few minor hiccups that Taylor and I worked through. Apparently there were a few settings that needed to be changed and I took the role of Guinea pig.
+* After finishing the lab I feel like I am overthinking the labs as I am constantly asking questions and I can't help but feel stupid.   
 
 **Milestone 6:** 
 
