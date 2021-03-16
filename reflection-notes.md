@@ -24,6 +24,8 @@
 * After finishing the lab I feel like I am overthinking the labs as I am constantly asking questions and I can't help but feel stupid.   
 
 **Milestone 6:** 
+* This lab went by ok, had a few hiccups here and there but all and all it went ok.
+* realistically though, I think I may have over thought a couple of the steps in this lab. Looking back at some of the other notes I made on other labs, I am doing it a lot. I don't know if it is the way I think or if I just want to get it right, but I need to find a way to not think so much during a lab.
 
 **Milestone 7:** 
 
