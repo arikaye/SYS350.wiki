@@ -27,9 +27,9 @@
 * This lab went by ok, had a few hiccups here and there but all and all it went ok.
 * realistically though, I think I may have over thought a couple of the steps in this lab. Looking back at some of the other notes I made on other labs, I am doing it a lot. I don't know if it is the way I think or if I just want to get it right, but I need to find a way to not think so much during a lab.
 
-**Milestone 7:** 
-
-**Milestone 8:** 
+**Milestone 7 & 8:**
+* Both the vMotion lab and the Site Recovery lab were completed without much issue.
+* This time I didn't ask as many questions as I have in previous labs. Maybe due to the fact that I couldn't stop talking about practically anything, even started talking about Minecraft for a bit. Regardless, I am a bit more confidant in my ability to complete labs. 
 
 **Milestone 9:** 
 
