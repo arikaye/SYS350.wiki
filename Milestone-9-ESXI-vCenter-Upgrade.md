@@ -1,8 +1,10 @@
 ### ESXI/vCenter Upgrade
 
-**Upgrading to vCenter 7.0**
-* Upload the vCenter 7.0 iso and put the iso disc image on MGMT like how vCenter was first installed.
-* Open up the installer and select upgrade.
-* Go though the process and be werey of the IP address it is requesting when addressing the Vcenter cerent IP it is 10.0.17.3 when giving the EXSI host ip it is 192.168.3.16.
-* 
+**Upgrading to vCenter**
+* got to the vCenter application manager via a web browser at https://vcenter-ip:5480
+* log in with admin credentials
+* go to update and select the version you wish to update to 6.7.0.47000
+* apply the update (will take about 15-20 min)
+
+
  
