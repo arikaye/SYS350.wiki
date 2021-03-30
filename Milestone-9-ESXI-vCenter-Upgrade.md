@@ -6,5 +6,8 @@
 * go to update and select the version you wish to update to 6.7.0.47000
 * apply the update (will take about 15-20 min)
 
+**updating EXSI Hosts with baseline**
+
+*press remediate to apply baseline.
 
  
