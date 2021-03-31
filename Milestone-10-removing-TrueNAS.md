@@ -5,7 +5,7 @@ Removing:
 * software adaptors
 * Then: Delete virtual machine
 
-**first**
+**First**
 * log into each nested host through the MGMT VM
 
 
@@ -15,5 +15,5 @@ Removing:
 * Go to storage and remove the NFS Datastore
 * Go to Adaptors and disable the ISCI software adaptor then proceed to reboot host (this will remove the ISCI datastore)
 
-**after**
+**After**
 * From the Host EXSI server delete the TrueNAS VM 
