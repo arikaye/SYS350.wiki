@@ -15,5 +15,6 @@
 * assign the update baseline you just created
 * press remediate to apply baseline.
 * after a few minutes the upgrade will be applied to the Nested server.
+* once done make sure to check compliance to make sure the update was applied successfully. 
 
  
