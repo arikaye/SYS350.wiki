@@ -31,9 +31,9 @@
 * Both the vMotion lab and the Site Recovery lab were completed without much issue.
 * This time I didn't ask as many questions as I have in previous labs. Maybe due to the fact that I couldn't stop talking about practically anything, even started talking about Minecraft for a bit. Regardless, I am a bit more confidant in my ability to complete labs. 
 
-**Milestone 9:** 
-
-**Milestone 10:** 
+**Milestone 9 & 10:** 
+* After the lab changed due to unexpected errors, upgrading vCenter to 6.7.0.48000 was simple enough through the application manager. 
+* the baseline upgrades were a different matter. Strangely at first, the baseline I created seemed to work on the first and third nested hosts, but it didn't work on the second one. While I managed to apply it, I still don't know why it was not able to be upgraded.   
 
 **Milestone 11:** 
 
