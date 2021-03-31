@@ -33,7 +33,9 @@
 
 **Milestone 9 & 10:** 
 * After the lab changed due to unexpected errors, upgrading vCenter to 6.7.0.48000 was simple enough through the application manager. 
-* the baseline upgrades were a different matter. Strangely at first, the baseline I created seemed to work on the first and third nested hosts, but it didn't work on the second one. While I managed to apply it, I still don't know why it was not able to be upgraded.   
+* the baseline upgrades were a different matter. Strangely at first, the baseline I created seemed to work on the first and third nested hosts, but it didn't work on the second one. While I managed to apply it, I still don't know why it was not able to be upgraded.
+* The removal of the TrueNAS VM and the ISCI "parts" did go by relatively quickly. though I did have some issues finding where these "parts" were.
+* I don't know if it is just me but the labs are becoming simpler in there tasks, though that dose not mean that they are getting easier. I am still asking a load of questions and a lot of them are confirmation and technical questions about certain aspects of the lab.   
 
 **Milestone 11:** 
 
