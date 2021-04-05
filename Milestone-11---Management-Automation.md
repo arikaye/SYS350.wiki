@@ -23,3 +23,5 @@
 ###### Get-VM
 
 **creating code**
+* code to export VM settings to a CSV file.
+![image](https://user-images.githubusercontent.com/47860515/113639346-f0fe3200-9646-11eb-8ae6-e8608ac71f3d.png)
