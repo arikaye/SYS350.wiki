@@ -40,6 +40,10 @@
 **Milestone 11:** 
 * The coding lab went by well, I should thank my previous experience in Sys480 for knowing how to install and create code in powerCLI.
 * this lab I was definitely more independent than most of the other labs I have done, as in I knew what I was doing for the most part.   
+* while working on the final while I have setup the basic prerequires for vCenterHA there are a handful of aspect that I think are part of the environment but I don't know if I can use them. 
+* 1. vCenter HA recommends 3 ESXI servers. I don't know if I can use the three I currently have or if I need to create new ones.
+* 2. In additon there are a few elements on the VMware docs that are conflicting.
+* I think I have gotten to a point where I can use the setup wizard, but I still need to ask the professor about a couple of things before I proceed.  
 
 **Milestone 12:** 
 
