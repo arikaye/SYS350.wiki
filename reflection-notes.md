@@ -38,6 +38,8 @@
 * I don't know if it is just me but the labs are becoming simpler in there tasks, though that dose not mean that they are getting easier. I am still asking a load of questions and a lot of them are confirmation and technical questions about certain aspects of the lab.   
 
 **Milestone 11:** 
+* The coding lab went by well, I should thank my previous experience in Sys480 for knowing how to install and create code in powerCLI.
+* this lab I was definitely more independent than most of the other labs I have done, as in I knew what I was doing for the most part.   
 
 **Milestone 12:** 
 
