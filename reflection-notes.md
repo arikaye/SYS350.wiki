@@ -46,5 +46,9 @@
 * I think I have gotten to a point where I can use the setup wizard, but I still need to ask the professor about a couple of things before I proceed.  
 
 **Milestone 12:** 
+* The AD setup lab went by ok no issues there
+* The wizard for  setting up HA will not pop up and I have no idea how to fix it. I setup an extra network incase it had to be on a different vswitch, I made sure to allow security settings to let any kind of traffic through and I added an NIC card to the network when everything else failed. 
+* I feel like I am atrociously behind as the end of the semester is coming and I haven't even gotten past the requite part of the HA setup to allow the HA wizard to launch.
+
 
 **Milestone 13:** 
