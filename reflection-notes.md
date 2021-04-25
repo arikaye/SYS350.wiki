@@ -52,3 +52,5 @@
 
 
 **Milestone 13:** 
+* Still having trouble with signing the certificate but I was able to complete the sites and services lab, though I hope I did it correctly as part of me feels like I interpreted the deliverable wrong. 
+* With help from Taylor, we were able to get VCHA up and running though it was hard to delete the vcenter VM and start the deployment process over gain. Now the next task is to learn about VCHA, what it provides to a network, and how it dose what it support to do at a high level.
