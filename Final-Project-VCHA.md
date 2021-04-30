@@ -6,7 +6,7 @@
 * The primary system running the vCenter server. The active nodes' role is to replicate data to the Passive node.
 
 **Passive Node**
-* A clone of the active node and constantly receives updates from it. The passive node takes over when the active node goes down and failover occurs.  
+* A clone of the active node and constantly receives updates from it (also must be in sync with the active node). The passive node takes over when the active node goes down and failover occurs.  
 
 **Witness Node**
 * Serves the role as something like a listener and mediator between the two other nodes. It provides protection against split decision scenarios being the tie breaker. basically it is used when the active and passive node can't communicate with each other.
