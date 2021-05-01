@@ -51,6 +51,7 @@
 * ![image](https://user-images.githubusercontent.com/47860515/116789293-2cd8bb80-aa7c-11eb-86b8-f8a140e1de98.png)
 * Before you start the failover make sure the force failover dialog box is not checked off and once you initiate failover the active node will go offline for a bit and the passive node will take over. Once the passive node takes over it will take the role of the active node and the active node will take the role of the passive node. until failover happens again the nodes will keep their roles.
 * if you try to log in to vCenter before the failover process is completed go to there will be a loading screen say that failover is in progress.
-* ![image](https://user-images.githubusercontent.com/47860515/116789778-93f76f80-aa7e-11eb-8319-9d6e642d06d8.png)  
+* ![image](https://user-images.githubusercontent.com/47860515/116789778-93f76f80-aa7e-11eb-8319-9d6e642d06d8.png)
+* after a little while the Active Node should failover to the passive node and vCenter will be back up and running properly with no dataloss.  
 
  
