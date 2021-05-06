@@ -17,7 +17,7 @@
 
 
 ### Setup
-* VCHA needs its own separate network and the port group to go along with it. 
+* VCHA needs its own separate network and the port group to go along with it.(make sure all the security settings are set to "accept") 
 * The vCenter host name can not have any capital letters otherwise it will not work and the wizard will not be able to be launched. (some versions of vCenter allow for the name to be changed and others do not and you need to deploy a new vCenter serve if that is the case.)
 * There need to be a DNS service with forward and reverse lookup zones.   
 
